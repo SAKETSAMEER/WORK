@@ -1,0 +1,49 @@
+#container{
+    background-color: rgb(255, 255, 131);
+    border-style: ridge;
+    margin: 10%;
+    border-width: 10px;
+    border-color: rgb(255, 205, 144);
+    border-radius: 10px;
+}
+#height {
+    margin: 10px;
+    border-style: bold;
+    border-width: 2px;
+    border-color: rgb(255, 205, 144);
+    border-radius: 10px;
+}
+#weight {
+    margin: 10px;
+    border-style: bold;
+    border-width: 2px;
+    border-color: rgb(255, 205, 144);
+    border-radius: 10px;
+}
+#header {
+    display: block;
+    font-size: 40px;
+    color: brown;
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+#result{
+    font-size: 20px;
+}
+#info {
+    display: flex;
+  justify-content: center; /* Horizontal center */
+  align-items: center;     /* Vertical center (optional) */
+}
+#submit {
+    display: block;
+    color: rgb(255, 255, 255);
+    background-color: rgb(200, 11, 11);
+    border-radius: 15%;
+    font-size: 20px;
+    padding: 10px 20px 10px 20px;
+    margin-left: 45%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-width: 2px;
+}
